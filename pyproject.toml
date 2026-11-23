@@ -1,0 +1,11 @@
+[project]
+name = "pfe-career-manager-2027"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.2,<3",
+    "streamlit>=1.48,<2",
+    "supabase>=2.20,<3",
+]
